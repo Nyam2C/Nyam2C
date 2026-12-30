@@ -25,11 +25,4 @@
 
 <br/>
 
-## 📊 GitHub Stats
-
-<p>
-  <img src="./profile/stats.svg" height="170" alt="GitHub stats" />
-  <img src="./profile/top-langs.svg" height="170" alt="Top languages" />
-</p>
-
 <a href="https://solved.ac/qkrxogus502/"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=qkrxogus502" height="170" alt="solved.ac" /></a>
